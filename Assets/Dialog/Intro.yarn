@@ -1,0 +1,33 @@
+﻿title: MC_Intro
+---
+You: Let's find us some infecteds. (Press space to continue.)
+<<declare $NPC = "Super">>
+<<declare $Chance = 0>>
+===
+
+
+title: Intro
+position: 10,201
+---
+{$NPC}: Hi, I'm {$NPC}. 
+<<if $NPC == "James">>
+    <<set $Chance = 0>>
+    {$NPC}: Have you seen my wife... Mary?
+    {$NPC}: She died of that damn disease 3 years ago.
+    {$NPC}: She said this whole train was our "Special Place".
+    {$NPC}: What could she mean?
+    {$NPC}: She had never been on a train in her life.
+    {$NPC}: ...
+    {$NPC}: ... What do you mean I'm "wide"?
+<<endif>>
+<<if $Chance == 1>>
+    {$NPC}: I kinda hate you.
+<<endif>>
+<<if $Chance == 2>>
+    {$NPC}: You stank.
+<<endif>>
+<<if $Chance == 3>>
+    {$NPC}: I heard this train was supposed to be full of guards... and food.
+    {$NPC}: Wonder what happened to that?
+<<endif>>
+===

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menus/MainMenu.unity
+    guid: 718f7f1c9b439644599e57500402a33d
+  - enabled: 1
+    path: Assets/Scenes/TestEnviron.unity
+    guid: db200eceb60c48f47bd982c524c746b7
+  - enabled: 1
+    path: Assets/Scenes/Credits.unity
+    guid: 67c09c223e602d64aa951dbbd216bf05
+  - enabled: 1
+    path: Assets/Scenes/Settings.unity
+    guid: 0463036318067944c8e51883807e8900
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: b15e66061cec77747a3977a71451ad8a
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: f26463bfdf331ec4dbaee400feee092e, type: 3}
